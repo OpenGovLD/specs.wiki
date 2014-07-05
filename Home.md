@@ -4,7 +4,8 @@ This is The Fork (working title) of the original OParl project and continues the
 
 ## Highlights
 
-- Expressive Linked Data based on standards, not Ad Hoc solutions, no reinventing of wheels
+- Expressive Linked Data
+- Based on standards, not Ad Hoc solutions, no reinventing of wheels, avoiding NIH syndrome
 - High quality specification, using established standardization processes and guidelines
 - Modular structure of specification, supporting conformance statements
 - Main target user group consists of developers of comfortable, feature rich and advanced applications
