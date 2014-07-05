@@ -16,6 +16,7 @@ This is OpenGov (working title) of the original OParl project and continues the 
 - Integrated with established Linked Data vocabularies
 - Uses Hydra vocabulary to specify API in machine readable way
 - Uses Linked Data Fragments to enable implementation of advanced and performant search on client
+- Last but not least: the development processes are governed by transparency and the direct involvement of all interested stakeholders
 
 ## Summary
 
