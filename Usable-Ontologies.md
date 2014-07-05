@@ -25,7 +25,7 @@ http://www.w3.org/TR/xmlschema-2/#date
 http://www.w3.org/TR/xmlschema-2/#dateTime
 (https://github.com/OParl/specs/issues/37)
 
-Eine universelle Behandlung von Adressen, Georeferenzen etc. kann komplex sein. Siehe z.B.
+Adresses, Georeferences etc. can be very complex, see for example:
 http://www.geonames.org/ontology/documentation.html
 http://www.w3.org/2003/01/geo/
 http://www.w3.org/wiki/GeoInfo
@@ -39,10 +39,10 @@ http://www.w3.org/TR/vocab-dcat/
 Describing Linked Datasets with the VoID Vocabulary,
 W3C Interest Group Note 03 March 2011,
 http://www.w3.org/TR/void/
-(Dazu auch http://semanticweb.org/wiki/VoID)
+(See also http://semanticweb.org/wiki/VoID)
 (https://github.com/OParl/specs/issues/28)
 
-Zu "dc:license" und Lizenzen:
+On "dc:license" and licenses:
 http://linkeddatabook.com/editions/1.0/#htoc48
 (https://github.com/OParl/specs/issues/25)
 
