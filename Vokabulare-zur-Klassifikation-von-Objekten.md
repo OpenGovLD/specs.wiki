@@ -1,6 +1,6 @@
 Die Spezifikation sieht an einigen Stellen Vokabulare zur Klassifikation von Objekten vor. Mittelfristig, das heißt nach Fertigstellung der Spezifikation Version 1.0, sollte eine Standardisierung dieses Vokabulars angegangen werden.
 
-Zur Klassifizierung könnte OParl selbst Sammlungen von [skos:Concept](http://www.w3.org/TR/2009/REC-skos-reference-20090818/#concepts) Objekten bereit stellen.
+Zur Klassifizierung könnte The Fork selbst Sammlungen von [skos:Concept](http://www.w3.org/TR/2009/REC-skos-reference-20090818/#concepts) Objekten bereit stellen.
 
 Diese Seite ist eine Notizensammlung darüber, welche Vokabulare benötigt werden könnten.
 
@@ -101,6 +101,8 @@ Denkbar ist, dass OParl für die Klassifizierung von Drucksachen nur grobe Kateg
     ]
 }
 ```
+
+TODO: OParl eliminieren.
 
 TODO: Das obige Beispiel kann vereinfacht werden durch Angabe der Standardsprache Deutsch im Kontext. Dann entfällt die Notwendigkeit von "@language" und "@value" und es reicht so etwas:
 ```
