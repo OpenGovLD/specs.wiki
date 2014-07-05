@@ -15,7 +15,7 @@ This is The Fork (working title) of the original OParl project and continues the
 - Collaboration with W3C Open Government Community Group
 - Collaboration with schema.org
 - Collaboration with other relevant projects (such as OParl and Popolo)
-- Multilingual and not restricted to one country
+- Multilingual and not restricted to stakeholders in only one country
 
 ## Summary
 
