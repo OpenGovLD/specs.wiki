@@ -6,6 +6,7 @@ This is The Fork (working title) of the original OParl project and continues the
 
 - Expressive Linked Data based on standards, not Ad Hoc solutions, no reinventing of wheels
 - High quality specification, using established standardization processes and guidelines
+- Modular structure of specification, supporting conformance statements
 - Main target user group consists of developers of comfortable, feature rich and advanced applications
 - Oriented towards future, not dependent on legacy technology, standards or specifications
 - Collaboration with W3C Open Government Community Group, schema.org and other relevant projects (such as OParl and Popolo)
