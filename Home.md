@@ -10,6 +10,7 @@ This is The Fork (working title) of the original OParl project and continues the
 - Oriented towards future, not dependent on legacy technology, standards or specifications
 - Not reinventing wheels, based on existing state of the art standards (such as JSON-LD)
 - Integrated with established Linked Data vocabularies
+- Uses Hydra to specify API in machine readable way
 - Uses Linked Data Fragments to enable implementation of advanced and performant search on client
 - Collaboration with W3C Open Government Community Group
 - Collaboration with schema.org
