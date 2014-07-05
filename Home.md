@@ -1,6 +1,6 @@
-# The Fork
+# OpenGov
 
-This is The Fork (working title) of the original OParl project and continues the work on a specification based on JSON-LD (Linked Data) while OParl moves back to JSON and will not be compatible with JSON-LD.
+This is OpenGov (working title) of the original OParl project and continues the work on a specification based on JSON-LD (Linked Data) while OParl moves back to JSON and will not be compatible with JSON-LD.
 
 ## Highlights
 
@@ -19,7 +19,7 @@ This is The Fork (working title) of the original OParl project and continues the
 
 ## Summary
 
-The goal of The Fork is to become *the* state of the art specification for parliamentary data which can be used globally.
+The goal of OpenGov is to become *the* state of the art specification for parliamentary data which can be used globally.
 
 2014-07-05
 
