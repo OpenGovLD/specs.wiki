@@ -1,6 +1,6 @@
-# Beispiel @context
+# Example @context
 
-Dieses Beispiel ist noch nicht fertig!
+This example is *not* finished
 
     "@context" {
     "foaf": "http://xmlns.com/foaf/0.1/"
