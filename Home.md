@@ -4,18 +4,16 @@ This is The Fork (working title) of the original OParl project and continues the
 
 ## Highlights
 
-- Expressive Linked Data based on standards, not Ad Hoc solutions
+- Expressive Linked Data based on standards, not Ad Hoc solutions, no reinventing of wheels
 - High quality specification, using established standardization processes and guidelines
 - Main target user group consists of developers of comfortable, feature rich and advanced applications
 - Oriented towards future, not dependent on legacy technology, standards or specifications
-- Not reinventing wheels, based on existing state of the art standards (such as JSON-LD)
-- Integrated with established Linked Data vocabularies
-- Uses Hydra to specify API in machine readable way
-- Uses Linked Data Fragments to enable implementation of advanced and performant search on client
-- Collaboration with W3C Open Government Community Group
-- Collaboration with schema.org
-- Collaboration with other relevant projects (such as OParl and Popolo)
+- Collaboration with W3C Open Government Community Group, schema.org and other relevant projects (such as OParl and Popolo)
 - Multilingual and not restricted to stakeholders in only one country
+- Based on existing state of the art standards (such as JSON-LD)
+- Integrated with established Linked Data vocabularies
+- Uses Hydra vocabulary to specify API in machine readable way
+- Uses Linked Data Fragments to enable implementation of advanced and performant search on client
 
 ## Summary
 
