@@ -1,21 +1,21 @@
 # OpenGov
 
-This is OpenGov (working title) of the original OParl project and continues the work on a specification based on JSON-LD (Linked Data) while OParl moves back to JSON and will not be compatible with JSON-LD.
+This is OpenGov (working title), a fork of the original OParl project and continues the work on specifications based on JSON-LD (Linked Data) while OParl moves back to JSON and will not be compatible with JSON-LD.
 
 ## Highlights
 
 - Expressive Linked Data
-- Based on standards, not Ad Hoc solutions, no reinventing of wheels, avoiding NIH syndrome
+- Based on standards, not Ad Hoc solutions, no reinventing of wheels, avoiding [NIH syndrome](http://en.wikipedia.org/wiki/Not_invented_here)
 - High quality specification, using established standardization processes and guidelines
 - Modular structure of specification, supporting conformance statements
 - Main target user group consists of developers of comfortable, feature rich and advanced applications
 - Oriented towards future, not dependent on legacy technology, standards or specifications
-- Collaboration with W3C Open Government Community Group, schema.org and other relevant projects (such as OParl and Popolo)
+- Collaboration with [W3C Open Government Community Group](http://www.w3.org/community/opengov/), [schema.org](http://schema.org) and other relevant projects (such as [OParl](http://oparl.org) and [Popolo](http://popoloproject.com/))
 - Multilingual and not restricted to stakeholders in only one country
 - Based on existing state of the art standards (such as JSON-LD)
 - Integrated with established Linked Data vocabularies
-- Uses Hydra vocabulary to specify API in machine readable way
-- Uses Linked Data Fragments to enable implementation of advanced and performant search on client
+- Uses [Hydra Core Vocabulary](http://www.hydra-cg.com/spec/latest/core/) to specify API in machine readable way
+- Uses [Linked Data Fragments](http://linkeddatafragments.org/)(LDF) to enable implementation of advanced and performant search on client. LDF recently joined the the [Hydra Community Group](http://www.hydra-cg.com/)
 - Last but not least: the development processes are governed by transparency and the direct involvement of all interested stakeholders
 
 ## Summary
