@@ -1,4 +1,4 @@
-# OpenGov
+# OpenGovLD
 
 This is OpenGov (working title), a fork of the original OParl project and continues the work on specifications based on JSON-LD (Linked Data) while OParl moves back to JSON and will not be compatible with JSON-LD.
 
@@ -21,7 +21,7 @@ This is OpenGov (working title), a fork of the original OParl project and contin
 
 ## Summary
 
-The goal of OpenGov is to become *the* state of the art specification for parliamentary data which can be used globally.
+The goal of OpenGovLD is to become *the* state of the art specification for parliamentary data which can be used globally - first of all by joining forces with other best of breed specification projects.
 
-2014-07-05
+2014-07-06
 
