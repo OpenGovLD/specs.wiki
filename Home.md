@@ -16,7 +16,7 @@ This is OpenGovLD (working title), a fork of the original OParl project and cont
 - Based on existing state of the art standards (such as JSON-LD)
 - Integrated with established and best-of-breed Linked Data vocabularies
 - Uses [Hydra Core Vocabulary](http://www.hydra-cg.com/spec/latest/core/) to specify API in machine readable way
-- Uses [Linked Data Fragments](http://linkeddatafragments.org/)(LDF) to enable implementation of advanced and performant search on client. LDF recently joined the the [Hydra Community Group](http://www.hydra-cg.com/)
+- Uses [Linked Data Fragments](http://linkeddatafragments.org/)(LDF) to enable implementation of advanced and performant search on client. LDF recently joined the [Hydra Community Group](http://www.hydra-cg.com/)
 - Last but not least: the development processes are governed by [transparency](http://en.wikipedia.org/wiki/Transparency_%28behavior%29) and the direct involvement of all interested stakeholders
 
 ## Summary
