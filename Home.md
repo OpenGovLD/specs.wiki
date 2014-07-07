@@ -2,7 +2,7 @@
 
 This is OpenGov (working title), a fork of the original OParl project and continues the work on specifications based on JSON-LD (Linked Data) while OParl only supports JSON and will not be compatible with JSON-LD.
 
-## Highlights
+## Highlights, Features and Principles
 
 - Expressive Linked Data
 - Uses the namespace `https://www.w3.org/ns/opengov`
