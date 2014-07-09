@@ -1,2 +1,2 @@
-- Get all committees (subset of organiszations) from server
-- Get all future meetings of committees (subset of organiszations) from server
+- Get all committees (subset of organizations) from server
+- Get all future meetings of committees (subset of organizations) from server
