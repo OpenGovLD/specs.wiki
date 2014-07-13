@@ -10,7 +10,7 @@ The specification document will be very short and mostly consist of references t
 
 # Conformance Criteria
 
-The conformance criteria are designed to enable the easy implementation of polyglot servers which can satisfy the requirements both of this specification and the OParl specification at the same time.
+The conformance criteria are designed to enable the easy implementation of polyglot servers which can satisfy the requirements both of this specification and the OParl specification at the same time. At the time of writing both specifications are orthogonal.
 
 ## Client
 - MUST send `Accept` header with at least `application:ld+json`
