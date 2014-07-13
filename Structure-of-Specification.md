@@ -15,8 +15,9 @@ The conformance criteria are designed to enable the easy implementation of polyg
 ## Client
 - MUST send `Accept` header with at least `application:ld+json`
 - MAY send `Accept-Language`
-- MUST handle language maps
+- MUST handle language maps to enable Internationalization (i18n)
 
 ## Server
 - MUST handle client requests with an `Accept` value of `application:ld+json`
 - SHOULD use values provided by client with `Accept-Language` to determine the output of literals as language maps.
+- MUST output `skos:Concept` objects when OParl also allows literals
