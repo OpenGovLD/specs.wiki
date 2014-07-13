@@ -7,3 +7,14 @@ Maschine readable components (with HTML rendering):
 Verbal components:
 - JSON-LD Profile (for "simple" JSON)
 - Interoperability with OParl
+
+# Conformance Criteria
+
+## CLIENT:
+MUST send `Accept` header with at least `application:ld+json`
+MAY send `Accept-Language`
+
+## SERVER:
+MUST accept client requests for `application:ld+json`
+MUST accept `Accept-Language`
+
