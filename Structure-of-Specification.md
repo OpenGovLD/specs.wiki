@@ -16,6 +16,7 @@ The conformance criteria are designed to enable the easy implementation of polyg
 - MUST send `Accept` header with at least `application:ld+json`
 - MAY send `Accept-Language`
 - MUST handle language maps to enable Internationalization (i18n)
+- MUST handle all JSON-LD formats (such as compacted, expanded, flattened)
 
 ## Server
 - MUST handle client requests with an `Accept` value of `application:ld+json`
