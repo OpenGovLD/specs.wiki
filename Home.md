@@ -6,7 +6,7 @@ This is OpenGovLD (working title), a fork of the original OParl project and cont
 
 - Expressive Linked Data
 - Uses the namespace `https://www.w3.org/ns/opengov`
-- Based on standards, not Ad Hoc solutions, no reinventing of wheels, avoiding [NIH syndrome](http://en.wikipedia.org/wiki/Not_invented_here)
+- Based on open standards, not Ad Hoc solutions, no reinventing of wheels, avoiding [NIH syndrome](http://en.wikipedia.org/wiki/Not_invented_here)
 - High quality specification, using established standardization processes and guidelines
 - Modular structure of specification, supporting conformance statements
 - Main target user group consists of developers of comfortable, feature rich and advanced applications
