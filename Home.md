@@ -9,7 +9,7 @@ This is OpenGovLD (working title), a fork of the original OParl project and cont
 - Based on open standards, not Ad Hoc solutions, no reinventing of wheels, avoiding [NIH syndrome](http://en.wikipedia.org/wiki/Not_invented_here)
 - High quality specification, using established standardization processes and guidelines
 - Modular structure of specification, supporting conformance statements
-- Main target user group consists of developers of servers and comfortable, feature rich and advanced applications
+- Main target user groups consist of developers of servers and comfortable, feature rich and advanced applications
 - Oriented towards future, not dependent on legacy technology, standards or specifications
 - Collaboration with [W3C Open Government Community Group](http://www.w3.org/community/opengov/), [schema.org](http://schema.org) and other relevant projects (such as [OParl](http://oparl.org) and [Popolo](http://popoloproject.com/))
 - Multilingual and supporting stakeholders on the whole planet
