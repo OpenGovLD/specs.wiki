@@ -7,14 +7,15 @@ Create and host [skos:Concept](http://www.w3.org/TR/2009/REC-skos-reference-2009
 
 Body:classification - Art der Körperschaft
 
-## Organization)
+## Organization
 
-In der Praxis sind zwei Arten von Gruppierungen besonders wichtig, weshalb es hilfreich sein könnte, diese mittels skos:Concept identifizieren zu können:
+Three kinds of organizations are relevant:
 
 * **Fraktionen**: politische Gruppierungen, die in Parlamenten und Gremien häufig gemeinsam abstimmen.
 * **Ausschüsse**: Fachgremien, die beispielsweise Vorlagen beraten und dem Parlament eine Beschlussempfehlung geben
+* **political grouping**: external to the body, can be a party but also a loose group
 
-Gleichzeitig ist es durchaus denkbar, dass für diese beiden grundlegenden Arten von Gruppierungen in Zukunft separate Klassen definiert werden - die dann Unterklassen von "Organization" würden.
+These could be modeled either using skos or by creating subclasses of "Organization".
 
 ## Paper
 
@@ -24,7 +25,7 @@ Bezeichnet beispielsweise die Stadt Köln einen Antrag als "Antrag nach § 3 der
 
 Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe Kategorien bereitstellt, die dann durch genauere Definitionen vom jeweiligen Betreiber ergänzt werden können. Beispiele:
 
-* **Anfrage**: z. B. Frage einer Fraktion ode mehrerer Fraktionen an die Stadtverwaltung
+* **Anfrage**: z. B. Frage einer Fraktion oder mehrerer Fraktionen an die Stadtverwaltung
 * **Antrag**
 * **Beschlussvorlage**
 * **Mitteilung**: z. B. Informationen der Stadtverwaltung an den Rat oder einen Ausschuss
@@ -39,7 +40,7 @@ Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe K
 ```json
 {
     "@context": {
-        ...
+        "opengov": "http://www.w3.org/ns/opengov/",
         "skos": "http://www.w3.org/2004/02/skos/core#"
     },
     "@id": "opengov:papertypes",
