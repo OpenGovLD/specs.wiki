@@ -1,2 +1,3 @@
 - Get all committees (subset of organizations) from server
 - Get all future meetings of committees (subset of organizations) from server
+- Get all Papers for a Location, maybe using LDF (https://github.com/OParl/specs/issues/255)
