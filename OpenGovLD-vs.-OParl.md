@@ -2,7 +2,7 @@ OpenGovLD was forked from OParl. The list below contains some of the reasons why
 
 That being said here is a list of differences, not ordered by importance (the first one is an exception):
 
-* OpenGovLD is Linked Data, OParl ist not, https://github.com/OParl/specs/issues/237
+* *Linked Data*: OpenGovLD is Linked Data, OParl ist not, https://github.com/OParl/specs/issues/237
 
 * OpenGovLD is JSON-LD, OParl is pure JSON (even when it is looking like JSON-LD)
 
