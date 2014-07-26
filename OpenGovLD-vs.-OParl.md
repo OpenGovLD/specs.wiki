@@ -14,7 +14,7 @@ That being said here is a list of differences, not ordered by importance (the fi
 
 * OpenGovLD is preparing the future and not just expressing current practices and limitations. On the other side there have been attempts by OParl supporters representing vendors to restrict OParl to the status quo even when there were no technical reasons given for that, example: a long debate on wether allowing a `Person` in multiple `Body`s is reasonable or not (while there already exist several examples of this in reality!) https://github.com/OParl/specs/issues/243
 
-* OpenGovLD supports i18n as a fundamental feature. On the other side i18n was _removed_ from OParl, https://github.com/OParl/specs/issues/237#issuecomment-48591285
+* OpenGovLD supports i18n as a fundamental feature. On the other side i18n was _removed_ from OParl although there was an explicit request to support i18n, https://github.com/OParl/specs/issues/237#issuecomment-48591285
 
 * OpenGovLD is actively interested in close collaboration with other standardization efforts. OParl even let an offer from one of the JSON-LD authors drop to the ground. He had offered to create a JSON-LD context based on the current status of OParl.
 
