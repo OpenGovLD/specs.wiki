@@ -1,16 +1,16 @@
+_This is in German but will be translated sometime_
+
 # Linked Open Data (LOD)
 
-Informationen und Überlegungen zu _Linked_ Open Data.
+Ein *wesentliches* Kriterium für OpenGovLD ist, dass auch für solche RIS keine Barrieren bei der Implementierung errichtet werden, die nur wenige oder keine Verlinkungen der Daten anbieten können. Der Weg von Open Data zu Linked Open Data soll inkrementell erfolgen können.
 
-Ein *wesentliches* Kriterium für OParl ist, dass auch für solche RIS keine Barrieren bei der Implementierung von OParl errichtet werden, die nur wenige oder keine Verlinkungen der Daten anbieten können. Der Weg von Open Data zu Linked Open Data soll inkrementell erfolgen können.
-
-Gleichzeitig sollte jedoch OParl nicht selbst unnötig dem Angebot solcher Verlinkungen durch RIS entgegen stehen. Es gibt unterschiedliche Auffassungen dazu, was dies für Version 1.0 bedeutet.
+Gleichzeitig sollte jedoch OpenGovLD nicht selbst unnötig dem Angebot solcher Verlinkungen durch RIS entgegen stehen.
 
 Ein Mitautor der JSON-LD Spezifikation hat Unterstützung angeboten.
 
 ## JSON-LD
 
-OParl wird JSON verwenden. Eine Teilmenge von JSON ist JSON-LD, d.h. JSON-LD-Dokumente sind auch JSON-Dokumente. "LD" steht dabei für Linked Data.
+Eine Teilmenge von JSON ist JSON-LD, d.h. JSON-LD-Dokumente sind auch JSON-Dokumente. "LD" steht dabei für Linked Data.
 
 JSON-LD 1.0 - A JSON-based Serialization for Linked Data
 
@@ -28,47 +28,11 @@ Ein inkrementeller Ansatz wird auch von der Linked Data Szene gewünscht:
 
 Quelle: http://json-ld.org/requirements/latest/#structured-data
 
-Für OParl wird dieses Vorgehen überlegt:
-
-1. Ergänzung von @type
-2. Modifikation bzw. Ergänzung, so dass @id verwendet wird
-3. Ergänzung von @context
-
-### @type
-
-z.B.
-
-> "@type":"oparl:person"
-
-oder
-
-> "@type":"person"
-
-mit entsprechendem Inhalt im Kontext, der "person" auf "oparl:person" und "oparl" auf "http://oparl.de/noch_zu_definieren/person" abbildet.
-
-### @id
-Hierbei muss insbesondere der Umgang mit @id genauer durchdacht werden. Nach letztem Diskussions-Stand kann vorausgesetzt werden, dass _jede_ Körperschaft für _alle_ über OParl ausgelieferten JSON Dokumente bereits jetzt eine IRI angeben kann. Deshalb muss der Fall _nicht_ berücksichtigt werden, dass hier auch Identifikatoren angegeben werden können, die weltweit nicht eindeutig sind, sondern nur innerhalb der Körperschaft für die jeweilige Dokumentart.
-
-### [[@context]]
-
-Es ist möglicherweise sinnvoll, für OParl _einen_ Kontext für alle JSON-Dokumente zur Verfügung zu stellen:
-> http://oparl.de/contexts/oparl.jsonld
-
-(Versionierung muss hier noch ergänzt werden)
-
-Dieser kann dann durch eine Referenz in @context oder in einem http-"Link"-Header angegeben werden:
-
-> Link: <http://oparl.de/contexts/oparl.jsonld>; rel="http://www.w3.org/ns/json-ld#context"; type="application/ld+json"
-
-(Siehe http://json-ld.org/spec/latest/json-ld/#interpreting-json-as-json-ld)
-
 ## RDF ohne Anstrengung
 
 JSON-LD Konformität ist, wie oben demonstriert, nahezu mühelos zu erreichen. Mit dem gleichen Aufwand können aber auch JSON-LD Dokumente generiert werden, die zusätzlich eine _automatische_ Umwandlung in RDF ermöglichen. Damit ist dann die Brücke zwischen der Welt der Web-Technologien und der Welt der semantischen Technologien gebaut - und die RIS-Systeme müssen sich dazu noch nicht einmal mit der letzteren befassen !
 
 ### Blank Nodes
-
-[Die Ausführungen in diesem Abschnitt sind sehr wahrscheinlich nicht mehr von Bedeutung. Denn nach der Diskussion in https://github.com/OParl/specs/issues/10 ist klar, _dass_ grundsätzlich weltweit eindeutige IRIs verwendet werden _können_. Und sogar wenn dies nicht der Fall wäre gäbe es eine einfachere Lösung.]
 
 Für weltweit nicht eindeutige Identifikatoren können sogenannte "blank nodes" verwendet werden. Die Notation ist z.B. "_:12345" mit dem unterscheidenden Bestandteil "12345".
 
