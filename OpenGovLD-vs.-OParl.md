@@ -12,7 +12,7 @@ That being said here is a list of differences, not ordered by importance (the fi
 
 * *Governance*: OpenGovLD will adopt simple governance rules based on W3C expertise, governance of OParl is not defined, https://github.com/OParl/specs/issues/237 which already has led to transparency issues https://github.com/OParl/specs/issues/225
 
-* *Best vs. current practices*: OpenGovLD is preparing the future and not just expressing current practices and limitations. On the other side there have been attempts by OParl supporters representing vendors to restrict OParl to the status quo even when there were no technical reasons given for that, example: a long debate on wether allowing a `Person` in multiple `Body`s is reasonable or not (while there already exist several examples of this in reality!) https://github.com/OParl/specs/issues/243
+* *Best vs. current practices*: OpenGovLD is preparing the future and not just expressing current practices and limitations. On the other side attempts by OParl supporters representing vendors to _restrict_ OParl to the status quo even when there were _no_ technical reasons given for that were successful. One characteristic example: a long debate on wether allowing a `Person` in multiple `Body`s is reasonable or not - in which several examples of this situation in reality had been mentioned! The decision then was that OParl 1.0 makes it _impossible_ to express such a situation https://github.com/OParl/specs/issues/243
 
 * *I18N*: OpenGovLD supports i18n as a fundamental feature. On the other side i18n was _removed_ from OParl although there was an explicit request to support i18n, https://github.com/OParl/specs/issues/237#issuecomment-48591285
 
