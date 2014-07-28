@@ -23,4 +23,8 @@ This is OpenGovLD (working title), a fork of the original OParl project and cont
 
 The goal of OpenGovLD is to create a set of state of the art specifications for parliamentary data which can be used globally - first of all by joining forces with other best of breed specification projects.
 
+## Further info
+
+- [OpenGovLD vs. OParl]
+
 2014-07-06
