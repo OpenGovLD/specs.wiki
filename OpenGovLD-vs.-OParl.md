@@ -19,3 +19,5 @@ That being said here is a list of differences, not ordered by importance (the fi
 * *Collabortion*: OpenGovLD is actively interested in close collaboration with other standardization efforts. OParl even let an offer from one of the JSON-LD authors drop to the ground. He had offered to create a JSON-LD context based on the current status of OParl.
 
 * *Vocabulary*: OpenGovLD will always provide a vocabulary which is at least as expressive as the one used by OParl.
+
+* *Avoid need for vendor extensions*: OpenGovLD is _listening_ to suggestions from vendors and others. OParl _closes_ such issues even when there is an announcement by a vendor to create a (technically unsound) vendor extension due to _missing feature_ and a suggestion is submitted on how the requirement can be fulfilled in a reasonable way https://github.com/OParl/specs/issues/258
