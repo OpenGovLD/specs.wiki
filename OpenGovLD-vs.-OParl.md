@@ -16,7 +16,7 @@ That being said here is a list of differences, not ordered by importance (the fi
 
 * *I18N*: OpenGovLD supports i18n as a fundamental feature. On the other side i18n was _removed_ from OParl although there was an explicit request to support i18n, https://github.com/OParl/specs/issues/237#issuecomment-48591285
 
-* *Collabortion*: OpenGovLD is actively interested in close collaboration with other standardization efforts. OParl even let an offer from one of the JSON-LD authors drop to the ground. He had offered to create a JSON-LD context based on the current status of OParl.
+* *Collaboration*: OpenGovLD is actively interested in close collaboration with other standardization efforts. OParl even let an offer from one of the JSON-LD authors drop to the ground. He had offered to create a JSON-LD context based on the current status of OParl.
 
 * *Vocabulary*: OpenGovLD will always provide a vocabulary which is at least as expressive as the one used by OParl.
 
