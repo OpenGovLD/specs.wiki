@@ -4,6 +4,8 @@ That being said here is a list of differences, not ordered by importance (the fi
 
 * *Linked Data*: OpenGovLD is Linked Data, OParl ist not, https://github.com/OParl/specs/issues/237
 
+* *Project state*: OpenGovLD is a living project. On 2014-11-08 there had been no changes of the unreleased OParl specification document for about 4 months. This abrupt change of speed at the end of June, beginning of July 2014 essentially coincided with the decision of a former OParl developer to drop out of OParl and create the OpenGovLD-project.
+
 * *JSON-LD*: OpenGovLD is JSON-LD, OParl is pure JSON (even when it is looking like JSON-LD)
 
 * *Design*: OpenGovLD attempts to base all decisions on sound technical reasons. Some technical decisions made by OParl are neither effective nor efficient to fullfil stated requirements, worse: this happened even when the unsuitability was known, https://github.com/OParl/specs/issues/226
