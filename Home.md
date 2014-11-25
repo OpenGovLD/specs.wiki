@@ -5,7 +5,7 @@ This is OpenGovLD (working title), a fork of the original OParl project. It cont
 ## Highlights, Features and Principles
 
 - Expressive Linked Data
-- Uses the namespace `https://www.w3.org/ns/opengov`
+- Uses the namespace `https://www.w3.org/ns/opengov`. Integration in `schema.org` is an option to be discussed
 - Based on open standards, not Ad Hoc solutions, no reinventing of wheels, avoiding [NIH syndrome](http://en.wikipedia.org/wiki/Not_invented_here)
 - High quality specification, using established standardization processes and guidelines
 - Modular structure of specification, supporting conformance statements
@@ -17,7 +17,7 @@ This is OpenGovLD (working title), a fork of the original OParl project. It cont
 - Integrated with established and best-of-breed Linked Data vocabularies
 - Uses [Hydra Core Vocabulary](http://www.hydra-cg.com/spec/latest/core/) to specify API in machine readable way
 - Uses [Linked Data Fragments](http://linkeddatafragments.org/)(LDF) to enable implementation of advanced and performant search on client. LDF recently joined the [Hydra Community Group](http://www.hydra-cg.com/)
-- Last but not least: the development processes are governed by [transparency](http://en.wikipedia.org/wiki/Transparency_%28behavior%29) and the direct involvement of all interested stakeholders
+- Last but not least: the development processes are governed by [transparency](http://en.wikipedia.org/wiki/Transparency_%28behavior%29), [rough consensus (RFC 7282)](https://tools.ietf.org/html/rfc7282) and the direct involvement of all interested stakeholders
 
 ## Summary
 
