@@ -1,5 +1,7 @@
 OpenGovLD was forked from OParl. The list below contains some of the reasons why OpenGovLD is a separate project. In spite of this OpenGovLD is collaborating with OParl as far as this helps to develop a common vocabulary and to help those developers interested in creating polyglot servers or clients which implement both specifications.
 
+In any case there is no intention to denigrate anybody who contributed to OParl. And everybody who contributed to OParl *did* contribute at least _something_ which is used in OpenGovLD. The following list of differences does not change this.
+
 That being said here is a list of differences, not ordered by importance (the first one is an exception):
 
 * *Linked Data*: OpenGovLD is Linked Data, OParl ist not, https://github.com/OParl/specs/issues/237
