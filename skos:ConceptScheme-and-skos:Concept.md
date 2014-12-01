@@ -12,15 +12,15 @@ Body:classification - Art der Körperschaft
 
 Three kinds of organizations are relevant:
 
-* **Fraktionen**: politische Gruppierungen, die in Parlamenten und Gremien häufig gemeinsam abstimmen.
-* **Ausschüsse**: Fachgremien, die beispielsweise Vorlagen beraten und dem Parlament eine Beschlussempfehlung geben
+* **Fraktionen** (political caucus): politische Gruppierungen, die in Parlamenten und Gremien häufig gemeinsam abstimmen.
+* **Ausschüsse** (committee): Fachgremien, die beispielsweise Vorlagen beraten und dem Parlament eine Beschlussempfehlung geben
 * **political grouping**: external to the body, can be a party but also a loose group
 
 These could be modeled either using skos or by creating subclasses of "Organization".
 
 ## Paper
 
-Hier scheinen auf den ersten Blick große Ähnlichkeiten zwischen den Parlamenten zu bestehen. Auf den zweiten Blick entpuppen sich die Bezeichnungen als häufig im Detail unterschiedlich.
+There are similarities between different kinds of parliaments. But details are different.
 
 Bezeichnet beispielsweise die Stadt Köln einen Antrag als "Antrag nach § 3 der Geschäftsordnung", dann ist damit die Geschäftsordnung des Rates der Stadt Köln gemeint. Ob diese Art von Antrag in allen Details identisch mit einem anderen Antrag aus der Geschäftsordnung eines anderen Stadtrates ist, wäre nur nach aufwändiger Prüfung zu ermitteln.
 
@@ -37,6 +37,7 @@ Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe K
 ## JSON-LD Example
 
 **Arten von Drucksachen** (Paper)
+(this example exists only to illustrate the use of skos, it is not a suggestion for paper and other terms.)
 
 ```json
 {
@@ -53,11 +54,22 @@ Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe K
                 "@language": "de",
                 "@value": "Drucksache"
             },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Document"
+            },
             "skos:altLabel": {
                 "@language": "de",
                 "@value": "Vorlage"
             },
-            "skos:definition": "Eine nicht näher definierte Drucksache"
+            "skos:definition": {
+                "@language": "de",
+                "@value": "Eine nicht näher definierte Drucksache"
+            }
+            "skos:definition": {
+                "@language": "en",
+                "@value": "generic document"
+            }
         },
         {
             "@id": "opengov:papertypes#request",
@@ -65,6 +77,10 @@ Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe K
             "skos:prefLabel": {
                 "@language": "de",
                 "@value": "Antrag"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "motion"
             },
             "skos:definition": "Eine Drucksache, die von einer Fraktion oder einer Gruppe von Abgeordneten erstellt wurde. Mit dem Antrag wird das Parlament aufgefordert, etwas Bestimmtes zu beschließen."
         },
