@@ -42,7 +42,7 @@ Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe K
 ```json
 {
     "@context": {
-        "opengov": "http://www.w3.org/ns/opengov/",
+        "opengov": "http://www.w3.org/ns/opengov#",
         "skos": "http://www.w3.org/2004/02/skos/core#"
     },
     "@id": "opengov:papertypes",
@@ -65,7 +65,7 @@ Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe K
             "skos:definition": {
                 "@language": "de",
                 "@value": "Eine nicht näher definierte Drucksache"
-            }
+            },
             "skos:definition": {
                 "@language": "en",
                 "@value": "generic document"
@@ -82,7 +82,14 @@ Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe K
                 "@language": "en",
                 "@value": "motion"
             },
-            "skos:definition": "Eine Drucksache, die von einer Fraktion oder einer Gruppe von Abgeordneten erstellt wurde. Mit dem Antrag wird das Parlament aufgefordert, etwas Bestimmtes zu beschließen."
+            "skos:definition": {
+                "@language": "de",
+                "@value": "Eine Drucksache, die von einer Fraktion oder einer Gruppe von Abgeordneten erstellt wurde. Mit dem Antrag wird das Parlament aufgefordert, etwas Bestimmtes zu beschließen."
+            },
+            "skos:definition": {
+                "@language": "en",
+                "@value": "this string should be an English translation of the definition of the German term 'Antrag'."
+            }
         },
         {
             "@id": "opengov:papertypes#question",
@@ -91,7 +98,10 @@ Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe K
                 "@language": "de",
                 "@value": "Anfrage"
             },
-            "skos:definition": "Eine Drucksache, die von einer Fraktion oder einer Gruppe von Abgeordneten erstellt wurde. Sie enthält eine oder mehrere Fragen an die Regierung oder Verwaltung."
+            "skos:definition": {
+                "@language": "de",
+                "@value": "Eine Drucksache, die von einer Fraktion oder einer Gruppe von Abgeordneten erstellt wurde. Sie enthält eine oder mehrere Fragen an die Regierung oder Verwaltung."
+            }
         },
         {
             "@id": "opengov:papertypes#response",
@@ -100,7 +110,10 @@ Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe K
                 "@language": "de",
                 "@value": "Antwort"
             },
-            "skos:definition": "Eine Drucksache, mit der eine Anfrage beantwortet wird."
+            "skos:definition": {
+                "@language": "de",
+                "@value": "Eine Drucksache, mit der eine Anfrage beantwortet wird."
+            }
         },
         {
             "@id": "opengov:papertypes#bulletin",
@@ -109,7 +122,10 @@ Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe K
                 "@language": "de",
                 "@value": "Mitteilung"
             },
-            "skos:definition": "Eine Drucksache, die von der Regierung oder Verwaltung erstellt wurde. Sie enthält Informationen an das Parlament oder an Gremien des Parlaments."
+            "skos:definition": {
+                "@language": "de",
+                "@value": "Eine Drucksache, die von der Regierung oder Verwaltung erstellt wurde. Sie enthält Informationen an das Parlament oder an Gremien des Parlaments."
+            }
         },
         {
             "@id": "opengov:papertypes#draftresolution",
@@ -118,18 +134,21 @@ Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe K
                 "@language": "de",
                 "@value": "Beschlussvorlage"
             },
-            "skos:definition": "Eine Drucksache, die einen Entwurf eines Beschlusses enthält, der vom Parlament oder einem parlamentarischen Gremium gefasst werden soll."
+            "skos:definition": {
+                "@language": "de",
+                "@value": "Eine Drucksache, die einen Entwurf eines Beschlusses enthält, der vom Parlament oder einem parlamentarischen Gremium gefasst werden soll."
+            }
         }
     ]
 }
 ```
 
-TODO: Das obige Beispiel kann vereinfacht werden durch Angabe der Standardsprache Deutsch im Kontext. Dann entfällt die Notwendigkeit von "@language" und "@value" und es reicht so etwas:
+TODO: Using JSON-LD language maps might simplify the example.
+
+TODO: The examle above might be simplified by specifying a default language in the context. Then something like this would automatically result in the correct language tagging:
 ```
             "skos:prefLabel": "Beschlussvorlage",
 ```
-
-TODO: Zudem sollte auch "skos:definition" ein Sprach-Tag erhalten, was ebenfalls über den Kontext funktioniert.
 
 TODO: Das bisherige Beispiel (Kontext, aber nur rudimentär) illustriert auch eine Problematik bezüglich der Anforderungen an Clients. Diese müssen auch teilweise oder vollständig expandierte JSON-LD Dokumente verarbeiten können (Profile für diese Dokumente?!). 
 
