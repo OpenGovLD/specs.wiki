@@ -18,7 +18,7 @@ Secondary items:
 - Main target user groups consist of developers of servers and comfortable, *feature rich and advanced applications*
 - **Oriented towards (near) future**, not dependent on legacy technology, standards or specifications
 - **Collaboration** with [W3C Open Government Community Group](http://www.w3.org/community/opengov/), [schema.org](http://schema.org) and other relevant projects (such as [Popolo](http://popoloproject.com/) and [OParl](http://oparl.org) (but that specification project seems to be dead)
-- **Multilingual**
+- **Multilingual** and **I18N**
 - **Integrated** with established and best-of-breed **Linked Data vocabularies**
 - Uses the namespace **`https://www.w3.org/ns/opengov#`**. Integration in `schema.org` is an option to be discussed
 - Uses [**Hydra** Core Vocabulary](http://www.hydra-cg.com/spec/latest/core/) to specify API in machine readable way
