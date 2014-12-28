@@ -27,3 +27,5 @@ That being said here is a list of differences, not ordered by importance (the fi
 * *Vocabulary*: OpenGovLD will always provide a vocabulary which is at least as expressive as the one used by OParl.
 
 * *Avoid need for vendor extensions*: OpenGovLD is _listening_ to suggestions from vendors and others. OParl _closes_ such issues even when there is an announcement by a vendor to create a (technically unsound) vendor extension due to _missing feature_ and a suggestion is submitted on how the requirement can be fulfilled in a reasonable way https://github.com/OParl/specs/issues/258
+
+* *Version numbers*: OpenGovLD does not use version numbers as marketing instruments. OParl seems to intend to claim "1.0" for something which _does not even resolve all reported issues_.
