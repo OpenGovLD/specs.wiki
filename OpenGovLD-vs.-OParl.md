@@ -2,21 +2,21 @@ OpenGovLD was forked from OParl. The list below contains some of the reasons why
 
 In any case there is no intention to denigrate anybody who contributed to OParl. And everybody who contributed to OParl *did* contribute at least _something_ which is used in OpenGovLD. The following list of differences does not change this.
 
-That being said here is a list of differences, not ordered by importance (the first one is an exception):
+That being said here is a list of differences, not ordered by importance (the first ones are an exception):
+
+* *Governance*: OpenGovLD uses simple and transparent governance rules based on W3C and IETF expertise, governance of OParl is not defined, https://github.com/OParl/specs/issues/237 which already has led to transparency issues https://github.com/OParl/specs/issues/225
+
+* *Stakeholders*: As a project of the W3C Open Government Community Group OpenGovLD is open for all stakeholders. OParl has deliberately rejected the requirements of the Linked Data community (and not even accepted an offer from one of the main authors of the JSON-LD standard) and also rejected the requirements of those interested in support for other languages than German. All in the name of a specification which is "simple" to use for non-professional programmers (but has a length of about 60 pages!) - and reducing the time to release!
 
 * *Linked Data*: OpenGovLD is Linked Data, OParl ist not, https://github.com/OParl/specs/issues/237
 
-* *Stakeholders*: As part of the W3C Open Government Community Group OpenGovLD is open for all stakeholders. OParl has deliberately rejected the requirements of the Linked Data community (and not even accepted an offer from one of the main authors of the JSON-LD standard) and the requirements of those interested in support for other languages than German. All in the name of a specification which is "simple" to use for non-professional programmers (but has a length of about 60 pages!) - and reducing the time to release!
-
 * *Project state*: OpenGovLD is a living project. On 2014-11-08 there had been no changes of the unreleased OParl specification document and the state of reported issues for about 6 months. This abrupt change of speed at the end of June, beginning of July 2014 essentially coincided with the decision of a former OParl developer to drop out of OParl and create the OpenGovLD-project.
 
-* *JSON-LD*: OpenGovLD is JSON-LD, OParl is pure JSON (even when it is looking like JSON-LD)
+* *JSON-LD*: OpenGovLD is JSON-LD, OParl is only JSON (even when it is looking like JSON-LD)
 
 * *Design*: OpenGovLD attempts to base all decisions on sound technical reasons. Some technical decisions made by OParl are neither effective nor efficient to fullfil stated requirements, worse: this happened even when the unsuitability was known, https://github.com/OParl/specs/issues/226
 
 * *ObjectType and DataType*: OpenGovLD uses properties with URLs as ranges where appropriate and does not mix them with strings. OParl mixes URLs and strings (which is a problem because URLs also _are_ strings); example: ranges consisting of strings _and_ skos:Concept objects, originally no strings were allowed in such cases, this change was made in OParl without anyone having filed an issue https://github.com/OParl/specs/issues/212
-
-* *Governance*: OpenGovLD will adopt simple governance rules based on W3C expertise, governance of OParl is not defined, https://github.com/OParl/specs/issues/237 which already has led to transparency issues https://github.com/OParl/specs/issues/225
 
 * *Best vs. current practices*: OpenGovLD is preparing the future and not just expressing current practices and limitations. On the other side attempts by OParl supporters representing vendors to _restrict_ OParl to the status quo even when there were _no_ technical reasons given for that were successful. One characteristic example: a long debate on wether allowing a `Person` in multiple `Body`s is reasonable or not - in which several examples of this situation in reality had been mentioned! The decision then was that OParl 1.0 makes it _impossible_ to express such a situation https://github.com/OParl/specs/issues/243
 
