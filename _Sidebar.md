@@ -1,1 +1,0 @@
-[W3C Open Government Community Group](http://www.w3.org/community/opengov/)
