@@ -1,4 +1,5 @@
-_This page will be converted to English incrementally_
+_On 2014-12-29 the repository https://github.com/OpenGovLD/skos was created for these._
+_This page will be moved there and converted to English incrementally. The example was already moved._
 
 ---
 
@@ -32,120 +33,9 @@ Denkbar ist, dass OpenGovLD für die Klassifizierung von Drucksachen nur grobe K
 * **Mitteilung**: z. B. Informationen der Stadtverwaltung an den Rat oder einen Ausschuss
 * ...
 
-## Membership
-
-## JSON-LD Example
-
-**Arten von Drucksachen** (Paper)
-(this example exists only to illustrate the use of skos, it is not a suggestion for paper and other terms.)
-
-```json
-{
-    "@context": {
-        "opengov": "http://www.w3.org/ns/opengov#",
-        "skos": "http://www.w3.org/2004/02/skos/core#"
-    },
-    "@id": "opengov:papertypes",
-    "@graph": [
-        {
-            "@id": "opengov:papertypes#paper",
-            "@type": "skos:Concept",
-            "skos:prefLabel": {
-                "@language": "de",
-                "@value": "Drucksache"
-            },
-            "skos:prefLabel": {
-                "@language": "en",
-                "@value": "Document"
-            },
-            "skos:altLabel": {
-                "@language": "de",
-                "@value": "Vorlage"
-            },
-            "skos:definition": {
-                "@language": "de",
-                "@value": "Eine nicht näher definierte Drucksache"
-            },
-            "skos:definition": {
-                "@language": "en",
-                "@value": "generic document"
-            }
-        },
-        {
-            "@id": "opengov:papertypes#request",
-            "@type": "skos:Concept",
-            "skos:prefLabel": {
-                "@language": "de",
-                "@value": "Antrag"
-            },
-            "skos:prefLabel": {
-                "@language": "en",
-                "@value": "motion"
-            },
-            "skos:definition": {
-                "@language": "de",
-                "@value": "Eine Drucksache, die von einer Fraktion oder einer Gruppe von Abgeordneten erstellt wurde. Mit dem Antrag wird das Parlament aufgefordert, etwas Bestimmtes zu beschließen."
-            },
-            "skos:definition": {
-                "@language": "en",
-                "@value": "this string should be an English translation of the definition of the German term 'Antrag'."
-            }
-        },
-        {
-            "@id": "opengov:papertypes#question",
-            "@type": "skos:Concept",
-            "skos:prefLabel": {
-                "@language": "de",
-                "@value": "Anfrage"
-            },
-            "skos:definition": {
-                "@language": "de",
-                "@value": "Eine Drucksache, die von einer Fraktion oder einer Gruppe von Abgeordneten erstellt wurde. Sie enthält eine oder mehrere Fragen an die Regierung oder Verwaltung."
-            }
-        },
-        {
-            "@id": "opengov:papertypes#response",
-            "@type": "skos:Concept",
-            "skos:prefLabel": {
-                "@language": "de",
-                "@value": "Antwort"
-            },
-            "skos:definition": {
-                "@language": "de",
-                "@value": "Eine Drucksache, mit der eine Anfrage beantwortet wird."
-            }
-        },
-        {
-            "@id": "opengov:papertypes#bulletin",
-            "@type": "skos:Concept",
-            "skos:prefLabel": {
-                "@language": "de",
-                "@value": "Mitteilung"
-            },
-            "skos:definition": {
-                "@language": "de",
-                "@value": "Eine Drucksache, die von der Regierung oder Verwaltung erstellt wurde. Sie enthält Informationen an das Parlament oder an Gremien des Parlaments."
-            }
-        },
-        {
-            "@id": "opengov:papertypes#draftresolution",
-            "@type": "skos:Concept",
-            "skos:prefLabel": {
-                "@language": "de",
-                "@value": "Beschlussvorlage"
-            },
-            "skos:definition": {
-                "@language": "de",
-                "@value": "Eine Drucksache, die einen Entwurf eines Beschlusses enthält, der vom Parlament oder einem parlamentarischen Gremium gefasst werden soll."
-            }
-        }
-    ]
-}
-```
-
 TODO: Using JSON-LD language maps might simplify the example.
 
-TODO: The examle above might be simplified by specifying a default language in the context. Then something like this would automatically result in the correct language tagging:
+TODO: The example might be simplified by specifying a default language in the context. Then something like this would automatically result in the correct language tagging:
 ```
             "skos:prefLabel": "Beschlussvorlage",
 ```
