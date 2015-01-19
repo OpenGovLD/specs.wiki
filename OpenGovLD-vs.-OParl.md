@@ -10,9 +10,11 @@ That being said here is a list of differences, not ordered by importance (the fi
 
 * *Linked Data*: OpenGovLD is Linked Data, OParl ist not, https://github.com/OParl/specs/issues/237
 
-* *Project state*: OpenGovLD is a living project. On 2014-11-08 there had been no changes of the unreleased OParl specification document and the state of reported issues for about 6 months. This abrupt change of speed at the end of June, beginning of July 2014 essentially coincided with the decision of a former OParl developer to drop out of OParl and create the OpenGovLD-project.
+* *RESTful* API: OpenGovLD is RESTful, that includes the [HATEOS](http://en.wikipedia.org/wiki/HATEOAS) constraint as [formulated by Roy Fielding](http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven). OParl does not satisfy this constraint and requires a significant amount of out-of-band information.
 
 * *JSON-LD*: OpenGovLD is JSON-LD, OParl is only JSON (even when it is looking like JSON-LD)
+
+* *Project state*: OpenGovLD is a living project. On 2014-11-08 there had been no changes of the unreleased OParl specification document and the state of reported issues for about 6 months. This abrupt change of speed at the end of June, beginning of July 2014 essentially coincided with the decision of a former OParl developer to drop out of OParl and create the OpenGovLD-project.
 
 * *Design*: OpenGovLD attempts to base all decisions on sound technical reasons. Some technical decisions made by OParl are neither effective nor efficient to fullfil stated requirements, worse: this happened even when the unsuitability was known, https://github.com/OParl/specs/issues/226
 
