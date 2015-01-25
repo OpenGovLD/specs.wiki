@@ -1,10 +1,10 @@
-OpenGovLD was forked from OParl. The list below contains some of the reasons why OpenGovLD is a separate project. In spite of this OpenGovLD is collaborating with OParl as far as this helps to develop a common vocabulary and to help those developers interested in creating polyglot servers or clients which implement both specifications.
+OpenGovLD was forked from OParl on July 4, 2014. The list below contains some of the reasons why OpenGovLD is a separate project. In spite of this OpenGovLD tries to collaborate with OParl as far as that project is still alive. This can help to develop a common vocabulary and to help those developers interested in creating polyglot servers or clients which implement both specifications.
 
 In any case there is no intention to denigrate anybody who contributed to OParl. And everybody who contributed to OParl *did* contribute at least _something_ which is used in OpenGovLD. The following list of differences does not change this.
 
 That being said here is a list of differences, not ordered by importance (the first ones are an exception):
 
-* *Governance*: OpenGovLD uses simple and transparent governance rules based on W3C and IETF expertise, governance of OParl is not defined, https://github.com/OParl/specs/issues/237 which already has led to transparency issues https://github.com/OParl/specs/issues/225
+* *Governance*: OpenGovLD uses simple and transparent governance rules based on W3C and IETF expertise, governance of OParl is not defined, https://github.com/OParl/specs/issues/237 which already has led to severe transparency issues https://github.com/OParl/specs/issues/225 Official supporters of OParl as well as the general public are not informed about activities of the project - this includes decisions made by unknown people in announced conference calls https://github.com/OParl/specs/pull/270
 
 * *Stakeholders*: As a project of the W3C Open Government Community Group OpenGovLD is open for all stakeholders. OParl has deliberately rejected the requirements of the Linked Data community (and not even accepted an offer from one of the main authors of the JSON-LD standard) and also rejected the requirements of those interested in support for other languages than German. All in the name of a specification which is "simple" to use for non-professional programmers (but has a length of about 60 pages!) - and reducing the time to release!
 
@@ -34,4 +34,4 @@ That being said here is a list of differences, not ordered by importance (the fi
 
 * *Version numbers*: OpenGovLD does not use version numbers as marketing instruments. OParl seems to intend to claim "1.0" for something which _does not even resolve all reported issues_.
 
-* *Quality*: the OpenGovLD project wants to hear, know and inform about all potential issues and questions, large ones and small ones. OParl _deletes_ unresolved questions https://github.com/OParl/specs/pull/270 without resolving or tracking them.
+* *Quality*: the OpenGovLD project wants to hear, know and inform about all potential issues and questions, large ones and small ones. OParl intends to _delete_ unresolved questions https://github.com/OParl/specs/pull/270 without resolving or tracking them.
