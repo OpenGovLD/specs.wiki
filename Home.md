@@ -1,6 +1,6 @@
 # OpenGovLD
 
-This is OpenGovLD (working title), a fork of the original OParl project (which seems to be dead since July 2014). OpenGovLD continues the work on specifications based on JSON-LD (Linked Data) while the OParl specification only supports JSON and will not be compatible with JSON-LD.
+OpenGovLD came to life on July 4, 2014, as a fork of the German OParl project. Since then OpenGovLD continues the work on state-of-the art specifications based on JSON-LD (Linked Data) and in close collaboration with other projects and within the W3C Open Government Community Group..
 
 ## Highlights, Features and Principles
 
