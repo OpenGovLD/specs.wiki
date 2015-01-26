@@ -28,3 +28,10 @@ http://www.w3.org/community/opengov/
 
 Background of Popolo and W3C Open Government CG
 http://lists.w3.org/Archives/Public/public-opengov/2013Mar/0001.html
+
+## Literature
+
+Aaron Swartz's A Programmable Web: An Unfinished Work
+Synthesis Lectures on the Semantic Web: Theory and Technology
+February 2013, 64 pages,
+http://www.morganclaypool.com/doi/abs/10.2200/S00481ED1V01Y201302WBE005
