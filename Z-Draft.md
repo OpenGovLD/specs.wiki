@@ -1,4 +1,4 @@
-Do *not* use this, work in progress :-)
+# Do *not* use this, work in progress :-)
 
 http://www.hydra-cg.com/spec/latest/core/
 
@@ -7,7 +7,7 @@ opengov:LegislativeTerm
 "Description of legislative term."
 "Beschreibung einer Wahlperiode."
 
-a context:
+## A context
 
 {
     "name": {
@@ -24,6 +24,8 @@ a context:
     }   
 }
 
+## Example
+
 {
     "@context": {
         "TODO": "use `schema:validFrom` and `schema:validThrough`"
@@ -35,6 +37,7 @@ a context:
     "endDate":  "2013-12-03T16:30:00+01:00"
 },
 
+## Hydra
 
 {
   "@context": "http://www.w3.org/ns/hydra/context.jsonld",
@@ -55,8 +58,10 @@ a context:
 
 {
     "label": "name".
-    "comment": "Nutzerfreundliche Bezeichnung der Wahlperiode."@de,
-    "comment": "Userfriendly name of legislative term."@en,
+    "comment": {
+        "de": "Nutzerfreundliche Bezeichnung der Wahlperiode.",
+        "en": "Userfriendly name of legislative term."
+    }
     "domain": "opengov:LegislativeTerm",
     "range": "xsd:string",
     "cardinality": 1,
@@ -65,21 +70,25 @@ a context:
 
 {
     "label": "startDate",
-    "comment": "Der erste Tag der Wahlperiode."@de,
-    "comment": "The first day of the legislative term."@en,
+    "comment": {
+        "de": "Der erste Tag der Wahlperiode.",
+        "en": "The first day of the legislative term."
+    },
     "domain": "opengov:LegislativeTerm",
     "range": "xsd:date",
-    "cardinality": 0 bis 1,
+    "maxCardinality": 1,
     "requirement": EMPFOHLEN
 },
 
 {
     "label": "endDate",
-    "comment": "Der letzte Tag der Wahlperiode."@de,
-    "comment": "The last day of the legislative term"@en,
+    "comment": {
+        "de": "Der letzte Tag der Wahlperiode.",
+        "en": "The last day of the legislative term"
+    },
     "domain": "opengov:LegislativeTerm",
     "range": "xsd:date",
-    "cardinality": 0 bis 1,
+    "maxCardinality": 1,
     "requirement": EMPFOHLEN
 }
 
