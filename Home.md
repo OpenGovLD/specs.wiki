@@ -12,7 +12,7 @@ Main items:
 
 Secondary items:
 
-- True **RESTful** API, satisfying the [HATEOS](http://en.wikipedia.org/wiki/HATEOAS) constraint
+- True **RESTful** API, satisfying the [HATEOAS](http://en.wikipedia.org/wiki/HATEOAS) constraint
 - **Sound solutions of issues**, not Ad Hoc solutions, no reinventing of wheels, avoiding [NIH syndrome](http://en.wikipedia.org/wiki/Not_invented_here)
 - **High quality** specification, using well-established standardization processes and guidelines
 - **Modular** structure of specification, supporting conformance statements
