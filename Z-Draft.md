@@ -2,11 +2,6 @@
 
 http://www.hydra-cg.com/spec/latest/core/
 
-opengov:LegislativeTerm
-
-"Description of legislative term."
-"Beschreibung einer Wahlperiode."
-
 ## A context
 
 {
@@ -56,6 +51,11 @@ opengov:LegislativeTerm
     ... Statuses that should be expected and handled properly ... 
   ]
 
+opengov:LegislativeTerm
+"comment": {
+    "en": "Description of legislative term.",
+    "de": "Beschreibung einer Wahlperiode."
+}
 {
     "label": "name".
     "comment": {
