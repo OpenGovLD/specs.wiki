@@ -1,11 +1,3 @@
-Linking Parliamentary Data (LIPARM), 
-Access to the UK’s entire parliamentary record, 
-http://www.jisc-content.ac.uk/node/466 und 
-http://www.liparm.ac.uk/
-
-LIPARM,
-http://www.liparm.ac.uk/?page_id=61
-
 Parliamentary informatics, 
 http://en.wikipedia.org/wiki/Parliamentary_informatics
 
@@ -20,6 +12,18 @@ Declaration on Parliamentary Openness,
 Items 35-44 are most relevant,
 http://www.openingparliament.org/declaration
 
+### Linking Parliamentary Data (LIPARM), 
+
+Linking Parliamentary Data (LIPARM), 
+Access to the UK’s entire parliamentary record, 
+http://www.jisc-content.ac.uk/node/466 und 
+http://www.liparm.ac.uk/
+
+LIPARM,
+http://www.liparm.ac.uk/?page_id=61
+
+### W3C Open Government Community Group and Popolo
+
 Popolo:
 http://popoloproject.com/
 
@@ -28,6 +32,10 @@ http://www.w3.org/community/opengov/
 
 Background of Popolo and W3C Open Government CG
 http://lists.w3.org/Archives/Public/public-opengov/2013Mar/0001.html
+
+### offenesparlament.de
+
+https://github.com/okfde/offenesparlament.de/issues/39
 
 ## Literature
 
