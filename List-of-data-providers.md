@@ -9,7 +9,11 @@
 - https://za-peoples-assembly.popit.mysociety.org/api
 - https://kenyan-politicians.popit.mysociety.org/api
 
+### PopIt future
+- https://github.com/mysociety/popit/issues/792 (JSON list of all instances in popit)
+
 ## To review
 - http://docs.opencivicdata.org/en/latest/api/index.html (same as http://scrapers.herokuapp.com/ according to James McKinney)
 - https://github.com/KohoVolit/api.parldata.eu
 - https://github.com/tmtmtmtm/eduskunta-popolo
+
