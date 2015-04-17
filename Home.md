@@ -17,7 +17,7 @@ Secondary items:
 - **High quality** specification, using well-established standardization processes and guidelines
 - **Modular** structure of specification, supporting conformance statements
 - Main target user groups consist of developers of servers and comfortable, *feature rich and advanced applications*
-- **Oriented towards (near) future**, not dependent on legacy technology, standards or specifications
+- **Oriented towards (near) future**, not dependent on legacy technology or legacy specifications
 - **Collaboration** with [W3C Open Government Community Group](http://www.w3.org/community/opengov/), [schema.org](http://schema.org) and other relevant projects (such as [Popolo](http://popoloproject.com/) and [OParl](http://oparl.org) (but that specification project seems to be dead)
 - **Multilingual** and **I18N**
 - **Integrated** with established and best-of-breed **Linked Data vocabularies**
