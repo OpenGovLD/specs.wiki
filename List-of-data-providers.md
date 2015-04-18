@@ -16,4 +16,4 @@
 - http://docs.opencivicdata.org/en/latest/api/index.html (same as http://scrapers.herokuapp.com/ according to James McKinney)
 - https://github.com/KohoVolit/api.parldata.eu
 - https://github.com/tmtmtmtm/eduskunta-popolo
-
+- http://datahub.io/
