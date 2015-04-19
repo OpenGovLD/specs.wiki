@@ -37,6 +37,10 @@ http://lists.w3.org/Archives/Public/public-opengov/2013Mar/0001.html
 
 https://github.com/okfde/offenesparlament.de/issues/39
 
+## Collections of data or vocabularies
+
+http://lov.okfn.org/
+
 ## Literature
 
 Aaron Swartz's A Programmable Web: An Unfinished Work
