@@ -33,13 +33,21 @@ http://www.w3.org/community/opengov/
 Background of Popolo and W3C Open Government CG
 http://lists.w3.org/Archives/Public/public-opengov/2013Mar/0001.html
 
-### offenesparlament.de
+### Germany
 
-https://github.com/okfde/offenesparlament.de/issues/39
+offenesparlament.de https://github.com/okfde/offenesparlament.de/issues/39
 
-## Collections of data or vocabularies
+Offener Rat Münster http://rat.codeformuenster.org/
 
-http://lov.okfn.org/
+## Collections of vocabularies
+
+LOV http://lov.okfn.org/
+
+- http://lov.okfn.org/dataset/lov/vocabs/gc (http://www.oegov.org/core/owl/gc)
+- http://lov.okfn.org/dataset/lov/vocabs/gd (http://vocab.data.gov/gd)
+- http://lov.okfn.org/dataset/lov/vocabs/parl (http://reference.data.gov.uk/def/parliament)
+- http://lov.okfn.org/dataset/lov/vocabs/cgov (http://reference.data.gov.uk/def/central-government)
+- http://lov.okfn.org/dataset/lov/vocabs/elec (http://purl.org/ctic/sector-publico/elecciones)
 
 ## Literature
 
