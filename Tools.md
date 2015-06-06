@@ -13,5 +13,10 @@
 ## SPARQL UI
 - http://yasgui.org/
 
+## csv
+- https://bitbucket.org/neilb/csvfix can be used to correct date formats etc. Documentation: http://neilb.bitbucket.org/csvfix/manual/csvfix16/csvfix.html
+- https://github.com/onyxfish/csvkit
+- http://tarql.github.io/ SPARQL for csv
+
 ## Others
 - http://linkeddata.uriburner.com/
