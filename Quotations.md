@@ -31,3 +31,10 @@ http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven#comment-75
 ### Automated agents
 > When representations are provided in hypertext form with typed relations (using microformats of HTML, RDF in N3 or XML, or even SVG), then automated agents can traverse these applications almost as well as any human. There are plenty of examples in the linked data communities. More important to me is that the same design reflects good human-Web design, and thus we can design the protocols to support both machine and human-driven applications by following the same architectural style.
 http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven#comment-754
+
+## Martin Fowler
+
+### RMM and REST, weight of Roy Fielding's definition
+
+> I should stress that the RMM, while a good way to think about what the elements of REST, is not a definition of levels of REST itself. Roy Fielding has made it clear that level 3 RMM is a pre-condition of REST. Like many terms in software, REST gets lots of definitions, but since Roy Fielding coined the term, his definition should carry more weight than most.
+http://martinfowler.com/articles/richardsonMaturityModel.html
