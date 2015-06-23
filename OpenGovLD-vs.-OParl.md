@@ -10,6 +10,8 @@ That being said here is a list of differences, not ordered by importance (the fi
 
 * *Linked Data*: OpenGovLD is Linked Data, OParl ist not, https://github.com/OParl/specs/issues/237
 
+* *Bulk/export format* OpenGovLD provides a bulk format, OParl confirmed that it does not plan to do that, https://github.com/OParl/specs/issues/278#issuecomment-112318573
+
 * *RESTful* API: OpenGovLD is RESTful, that includes the [HATEOS](http://en.wikipedia.org/wiki/HATEOAS) constraint as [formulated by Roy Fielding](http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven). OParl does not satisfy this constraint (https://github.com/OParl/specs/issues/268) and requires a significant amount of out-of-band information. 
 
 * *JSON-LD*: OpenGovLD is JSON-LD, OParl is only JSON (even when it is looking like JSON-LD)
