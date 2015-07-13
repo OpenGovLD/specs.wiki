@@ -12,6 +12,9 @@
 ### PopIt future
 - https://github.com/mysociety/popit/issues/792 (JSON list of all instances in popit)
 
+## European Parliament
+- http://www.talkofeurope.eu/data/
+
 ## To review
 - http://docs.opencivicdata.org/en/latest/api/index.html (same as http://scrapers.herokuapp.com/ according to James McKinney)
 - https://github.com/KohoVolit/api.parldata.eu
