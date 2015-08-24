@@ -2,6 +2,8 @@
 
 OpenGovLD came to life on July 4, 2014, as a fork of the German OParl project. Since then OpenGovLD continues the work on state-of-the art specifications based on JSON-LD (Linked Data) and in close collaboration with other projects and within the W3C Open Government Community Group..
 
+2015-08-24: Due to a recent agreement with the OParl team and the OKF Deutschland e.V. the OpenGovLD project can use the name OParl-LD. No decision has yet been made if OParl-LD or OpenGovLD will be preferred in the future.
+
 ## Highlights, Features and Principles
 
 Main items:
