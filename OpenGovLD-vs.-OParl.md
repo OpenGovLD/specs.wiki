@@ -1,3 +1,7 @@
+_Recently there has been friendly communication with the people who are now developing OParl. Some of the issues below have been resolved. The text therefore is not up-to-date. 2015-08-29_
+
+***
+
 OpenGovLD was forked from OParl on July 4, 2014. The list below contains some of the reasons why OpenGovLD is a separate project. In spite of this OpenGovLD tries to collaborate with OParl as far as that project is still alive. This can help to develop a common vocabulary and to help those developers interested in creating polyglot servers or clients which implement both specifications.
 
 In any case there is no intention to denigrate anybody who contributed to OParl. And everybody who contributed to OParl *did* contribute at least _something_ which is used in OpenGovLD. The following list of differences does not change this.
