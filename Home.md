@@ -9,7 +9,7 @@ OpenGovLD came to life on July 4, 2014, as a fork of the German OParl project. S
 Main items:
 
 - All development processes are governed by [**transparency**](http://en.wikipedia.org/wiki/Transparency_%28behavior%29), [**rough consensus** (RFC 7282)](https://tools.ietf.org/html/rfc7282) and the direct involvement of all interested stakeholders
-- Supporting stakeholders on the **whole planet** (contributors so far from: Argentina, Austria, Belgium, Canada, South Corea, Germany)
+- Supporting stakeholders on the **whole planet** (contributors so far from: Argentina, Austria, Belgium, Brazil, Canada, South Corea, Germany)
 - Based on existing **state of the art** open standards (such as **JSON-LD**)
 - ![W3C Semantic Web logo](http://www.w3.org/Icons/SW/sw-horz-w3c.png)
 
