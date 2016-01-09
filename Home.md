@@ -36,4 +36,4 @@ The goal of OpenGovLD is to create a set of state of the art specifications for 
 
 - [[OpenGovLD vs. OParl]]
 
-Last change: 2014-12-28
+Last change: 2016-01-09
