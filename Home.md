@@ -1,3 +1,5 @@
+Students interested in a GSoC 2016 project can leave a message in https://github.com/OpenGovLD/specs/issues/122
+
 # OpenGovLD
 
 OpenGovLD came to life on July 4, 2014, as a fork of the German OParl project. Since then OpenGovLD continues the work on state-of-the art specifications based on JSON-LD (Linked Data) and in close collaboration with other projects and within the W3C Open Government Community Group..
