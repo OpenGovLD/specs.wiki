@@ -1,4 +1,4 @@
-Students interested in a **GSoC 2016** project can leave a message in https://github.com/OpenGovLD/specs/issues/122
+Students interested in a **GSoC 2017** project can leave a message in https://github.com/OpenGovLD/specs/issues/122
 
 # OpenGovLD
 
