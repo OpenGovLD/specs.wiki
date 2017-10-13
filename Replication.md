@@ -19,3 +19,9 @@
 * [Context-driven RDF Data Replication on Mobile Devices](http://www.semantic-web-journal.net/sites/default/files/swj130_3.pdf), by Stefan Zander and Bernhard Schandl
 
 * [Replication for Linked Data](http://laurensrietveld.nl/pdf/Replication_for_Linked_Data.pdf), by Laurens Rietveld
+
+* [Linked Data Patch Format](https://www.w3.org/TR/ldpatch/), W3C Working Group Note 28 July 2015
+
+* [PATCH Method for HTTP](https://tools.ietf.org/html/rfc5789), RFC 5789
+
+* [SPARQL 1.1 Graph Store HTTP Protocol](https://www.w3.org/TR/sparql11-http-rdf-update/#http-patch), W3C Recommendation 21 March 2013, in particular: 5.7 HTTP PATCH (Informative)
