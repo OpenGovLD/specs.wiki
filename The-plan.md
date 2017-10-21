@@ -32,3 +32,9 @@ See also: https://data.labs.pdok.nl/stories/semantics2017/
 ### Convert to LD and combine
 
 ### Convert dataset to HDT
+
+## Optimizations
+
+### [[Replication]]
+
+### "Substring Filtering for Low-Cost Linked Data Interfaces"
