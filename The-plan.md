@@ -43,6 +43,7 @@ See also: https://data.labs.pdok.nl/stories/semantics2017/
 ## Optimizations
 
 * [[Replication]]
+* Streaming
 * [Substring Filtering for Low-Cost Linked Data Interfaces](http://linkeddatafragments.org/publications/iswc2015-substring.pdf)
 * [Reducing the Network Load of Triple Pattern Fragments by Supporting Bind Joins](http://ceur-ws.org/Vol-1690/paper21.pdf) and http://olafhartig.de/brTPF-ISWC2016/
 * [brTPF: Bindings-Restricted Triple Pattern Fragments (Extended Version)](https://arxiv.org/pdf/1608.08148.pdf) and http://olafhartig.de/brTPF-ODBASE2016/
