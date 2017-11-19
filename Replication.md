@@ -25,3 +25,5 @@
 * [PATCH Method for HTTP](https://tools.ietf.org/html/rfc5789), RFC 5789
 
 * [SPARQL 1.1 Graph Store HTTP Protocol](https://www.w3.org/TR/sparql11-http-rdf-update/#http-patch), W3C Recommendation 21 March 2013, in particular: 5.7 HTTP PATCH (Informative)
+
+* [Continuous Client-side Query Evaluation over Dynamic Linked Data](http://rubensworks.net/raw/publications/2016/Continuous_Client-Side_Query_Evaluation_over_Dynamic_Linked_Data.pdf), Ruben Taelman, Ruben Verborgh, Pieter Colpaert, Erik Mannens, and Rik Van de Walle
