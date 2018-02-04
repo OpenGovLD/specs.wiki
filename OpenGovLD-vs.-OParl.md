@@ -20,8 +20,6 @@ That being said here is a list of differences, not ordered by importance (the fi
 
 * *JSON-LD*: OpenGovLD is JSON-LD, OParl is only JSON (even when it is looking like JSON-LD)
 
-* *Project state*: OpenGovLD is a living project. On 2014-11-08 there had been no changes of the unreleased OParl specification document and the state of reported issues for about 6 months. This abrupt change of speed at the end of June, beginning of July 2014 essentially coincided with the decision of a former OParl developer to drop out of OParl and create the OpenGovLD-project.
-
 * *Design*: OpenGovLD attempts to base all decisions on sound technical reasons. Some technical decisions made by OParl are neither effective nor efficient to fullfil stated requirements, worse: this happened even when the unsuitability was known, https://github.com/OParl/specs/issues/226
 
 * *ObjectType and DataType*: OpenGovLD uses properties with URLs as ranges where appropriate and does not mix them with strings. OParl mixes URLs and strings (which is a problem because URLs also _are_ strings); example: ranges consisting of strings _and_ skos:Concept objects, originally no strings were allowed in such cases, this change was made in OParl without anyone having filed an issue https://github.com/OParl/specs/issues/212
@@ -43,3 +41,5 @@ That being said here is a list of differences, not ordered by importance (the fi
 * *Quality*: the OpenGovLD project wants to hear, know and inform about all potential issues and questions, large ones and small ones. OParl has _deleted_ unresolved questions https://github.com/OParl/specs/pull/270 without resolving or tracking them.
 
 * *Security*: Obviously OParl data is about political material. Therefore encrypted data transfer makes some sense. But OParl mentions forwarding from https to http as an option (yes, _that_ direction). https://github.com/OParl/specs/issues/271 And the project _deleted_ a question asking if that is ok. But not only that. The main author praised that deletion as "looking good". https://github.com/OParl/specs/pull/270#issuecomment-71373009 Is any further comment necessary?
+
+* *Standard Conformance*: OpenGovLD does not contradict well-established standards like HTTP but is based on them. OParl prescribes the use of HTTP Status Code 200 ("OK") for deleted objects: https://github.com/OParl/spec/issues/394
