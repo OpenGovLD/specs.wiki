@@ -12,6 +12,10 @@
 
 ## Literature
 
+* [Why LD Patch](https://bertails.org/2014/09/20/why-ldpatch/), by Alexandre Bertails
+
+* [LDP PATCH Proposals](https://www.w3.org/2012/ldp/wiki/LDP_PATCH_Proposals) mentioning 8 proposals
+
 * [Der OParl Update-Mechanismus: schnelles Aktualisieren eines lokalen Bestandes](https://oparl.org/2017/09/05/der-oparl-update-mechanismus-schnelles-aktualisieren-eines-lokalen-bestandes), by Ernesto Ruge
 
 * [Replication and Versioning of Partial RDF Graphs](https://link.springer.com/content/pdf/10.1007%2F978-3-642-13486-9_3.pdf), by Bernhard Schandl
