@@ -9,7 +9,7 @@
 ## Open Questions
 
 * Can SPARQL be used ?
-* Can Triple Pattern Fragments (TPF) be used?
+* (How) Can Triple Pattern Fragments (TPF) be used?
 
 ## Literature
 
