@@ -11,10 +11,11 @@
 * Can SPARQL be used ?
 * (How) Can Triple Pattern Fragments (TPF) be used?
 
-## Literature
-
+## Literature (not sorted or ordered)
+* [RDF lists and SPARQL](http://www.snee.com/bobdc.blog/2014/04/rdf-lists-and-sparql.html), by Bob DuCharme
+* [Updating RDF Lists with SPARQL](http://seaborne.blogspot.de/2011/03/updating-rdf-lists-with-sparql.html), by Andy Seaborne
 * [Why LD Patch](https://bertails.org/2014/09/20/why-ldpatch/), by Alexandre Bertails
-* [LDP PATCH Proposals](https://www.w3.org/2012/ldp/wiki/LDP_PATCH_Proposals) mentioning 8 proposals
+* [LDP PATCH Proposals](https://www.w3.org/2012/ldp/wiki/LDP_PATCH_Proposals) brief descriptions of eight proposals
 * [Der OParl Update-Mechanismus: schnelles Aktualisieren eines lokalen Bestandes](https://oparl.org/2017/09/05/der-oparl-update-mechanismus-schnelles-aktualisieren-eines-lokalen-bestandes), by Ernesto Ruge
 * [Replication and Versioning of Partial RDF Graphs](https://link.springer.com/content/pdf/10.1007%2F978-3-642-13486-9_3.pdf), by Bernhard Schandl
 * [Context-driven RDF Data Replication on Mobile Devices](http://www.semantic-web-journal.net/sites/default/files/swj130_3.pdf), by Stefan Zander and Bernhard Schandl
