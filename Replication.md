@@ -4,6 +4,7 @@
 * number of requests
 * amount of processing on server
 * no special solutions
+* JSON serialisation should be possible
 
 ## Open Questions
 
