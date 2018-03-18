@@ -13,6 +13,7 @@
 
 ## Literature (not sorted or ordered)
 * [Delta - Synchronizing RDF Datasets](https://afs.github.io/rdf-delta/delta.html)
+* [RDF Patch](https://afs.github.io/rdf-delta/rdf-patch.html), relation to next spec version is to be clarified
 * [RDF Patch – Describing Changes to an RDF Dataset](https://afs.github.io/rdf-patch/), Unofficial Draft 26 August 2014
 * [RDF lists and SPARQL](http://www.snee.com/bobdc.blog/2014/04/rdf-lists-and-sparql.html), by Bob DuCharme
 * [Updating RDF Lists with SPARQL](http://seaborne.blogspot.de/2011/03/updating-rdf-lists-with-sparql.html), by Andy Seaborne
