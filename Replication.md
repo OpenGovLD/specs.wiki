@@ -24,12 +24,12 @@
 ### SPARQL
 * [RDF lists and SPARQL](http://www.snee.com/bobdc.blog/2014/04/rdf-lists-and-sparql.html), by Bob DuCharme
 * [SPARQL 1.1 Graph Store HTTP Protocol](https://www.w3.org/TR/sparql11-http-rdf-update/#http-patch), W3C Recommendation 21 March 2013, in particular: 5.7 HTTP PATCH (Informative)
+* [Updating RDF Lists with SPARQL](http://seaborne.blogspot.de/2011/03/updating-rdf-lists-with-sparql.html), by Andy Seaborne
 
 ### Others
 * [Delta: an ontology for the distribution of
 differences between RDF graphs](https://www.w3.org/DesignIssues/lncs04/Diff.pdf), Tim Berners-Lee and Dan Connolly
 * [Delta - Synchronizing RDF Datasets](https://afs.github.io/rdf-delta/delta.html)
-* [Updating RDF Lists with SPARQL](http://seaborne.blogspot.de/2011/03/updating-rdf-lists-with-sparql.html), by Andy Seaborne
 * [LDP PATCH Proposals](https://www.w3.org/2012/ldp/wiki/LDP_PATCH_Proposals) brief descriptions of eight proposals
 * [Der OParl Update-Mechanismus: schnelles Aktualisieren eines lokalen Bestandes](https://oparl.org/2017/09/05/der-oparl-update-mechanismus-schnelles-aktualisieren-eines-lokalen-bestandes), by Ernesto Ruge
 * [Replication and Versioning of Partial RDF Graphs](https://link.springer.com/content/pdf/10.1007%2F978-3-642-13486-9_3.pdf), by Bernhard Schandl
