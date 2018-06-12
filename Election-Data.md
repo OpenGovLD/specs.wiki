@@ -1,4 +1,7 @@
+## Principles
 The same principles should apply to specifications as listed on the page: https://github.com/OpenGovLD/specs/wiki
+* JSON plus Linked Data: JSON-LD
+* Keep specification of data model separate from specification of synchronisation etc.
 
 ## Austria
 * https://github.com/OKFNat/offenewahlen_wikidata especially: https://github.com/OKFNat/offenewahlen_wikidata/issues/14
