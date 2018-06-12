@@ -1,7 +1,7 @@
 ## Principles
 The same principles should apply to specifications as listed on the page: https://github.com/OpenGovLD/specs/wiki
 * International requirements have priority
-* JSON plus Linked Data: JSON-LD
+* **Both** JSON **and** Linked Data: JSON-LD to unite communities
 * Keep specification of data model separate from specification of synchronisation etc.
 
 ## Austria
