@@ -1,8 +1,12 @@
 ## Principles
-The same principles should apply to specifications as listed on the page: https://github.com/OpenGovLD/specs/wiki
+The same principles should apply to specifications as those listed on: https://github.com/OpenGovLD/specs/wiki
 * International requirements have priority
-* **Both** JSON **and** Linked Data: JSON-LD to unite communities
-* Keep specification of data model separate from specification of synchronisation etc.
+* **Both** JSON **and** Linked Data: JSON-LD to unite Open Data and Semantic Web communities
+* Keep specification of data model separate from specification of synchronisation and other features
+
+## Articles
+* Warum wir über Wahldaten reden müssen, Ulrike Thalheim und Boris Hekele, 19.01.18
+https://codefor.de/blog/warum-wir-ueber-wahldaten-reden-muessen.html
 
 ## Austria
 * https://github.com/OKFNat/offenewahlen_wikidata especially: https://github.com/OKFNat/offenewahlen_wikidata/issues/14
