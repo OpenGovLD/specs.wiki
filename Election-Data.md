@@ -1,8 +1,11 @@
+This page is about specifications. Input is welcome!
+
 ## Principles
-The same principles should apply to specifications as those listed on: https://github.com/OpenGovLD/specs/wiki
 * International requirements have priority
 * **Both** JSON **and** Linked Data: JSON-LD to unite Open Data and Semantic Web communities
 * Keep specification of data model separate from specification of synchronisation and other features
+
+The same principles should apply to specifications as those listed on: https://github.com/OpenGovLD/specs/wiki
 
 ## Articles
 * Warum wir über Wahldaten reden müssen, Ulrike Thalheim und Boris Hekele, 19.01.18
