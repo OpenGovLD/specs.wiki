@@ -11,7 +11,12 @@ The same principles should apply to specifications as those listed on: https://g
 * Warum wir über Wahldaten reden müssen, Ulrike Thalheim und Boris Hekele, 19.01.18
 https://codefor.de/blog/warum-wir-ueber-wahldaten-reden-muessen.html
 
+* Feedback on Election Vocabulary, Christopher Gutteridge, February 16, 2016
+https://blog.soton.ac.uk/webteam/2016/02/16/feedback-on-election-vocabulary/
+
 ## Vocabularies
+
+* https://datastandards.directory/Elections
 
 ### Popolo
 These classes were specified to satisfy different use cases, but they likely are a good start:
