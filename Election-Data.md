@@ -11,6 +11,14 @@ The same principles should apply to specifications as those listed on: https://g
 * Warum wir über Wahldaten reden müssen, Ulrike Thalheim und Boris Hekele, 19.01.18
 https://codefor.de/blog/warum-wir-ueber-wahldaten-reden-muessen.html
 
+## Vocabularies
+
+### Popolo
+These classes were specified to satisfy different use cases, but they likely are a good start:
+* http://www.popoloproject.com/specs/vote.html
+* http://www.popoloproject.com/specs/vote-event.html
+* http://www.popoloproject.com/specs/count.html
+
 ## Austria
 * https://github.com/OKFNat/offenewahlen_wikidata especially: https://github.com/OKFNat/offenewahlen_wikidata/issues/14
 * https://github.com/OKFNat/offenewahlen_api/blob/master/DATA.md
