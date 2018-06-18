@@ -27,11 +27,13 @@ These classes were specified to satisfy different use cases, but they likely are
 These are maintained by the ISA Programme of the European Commission:
 * https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic/core-vocabularies
 
-## Austria
+## Countries
+
+### Austria
 * https://github.com/OKFNat/offenewahlen_wikidata especially: https://github.com/OKFNat/offenewahlen_wikidata/issues/14
 * https://github.com/OKFNat/offenewahlen_api/blob/master/DATA.md
 * https://github.com/OKFNat/offenewahlen-at/wiki
 * https://github.com/OKFNat/offenewahlen_api-specification
 
-## Germany
+### Germany
 * Workshop "Offene Wahldaten" bei der kdvz (Meeting in Erftstadt): https://doodle.com/poll/c6ab3wgg5sheq4aq
