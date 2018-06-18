@@ -14,9 +14,8 @@ https://codefor.de/blog/warum-wir-ueber-wahldaten-reden-muessen.html
 * Feedback on Election Vocabulary, Christopher Gutteridge, February 16, 2016
 https://blog.soton.ac.uk/webteam/2016/02/16/feedback-on-election-vocabulary/
 
-## Vocabularies
-
-* https://datastandards.directory/Elections
+## Existing vocabularies and specifications
+* https://datastandards.directory/Elections - a list of currently seven specifications 
 
 ### Popolo
 These classes were specified to satisfy different use cases, but they likely are a good start:
