@@ -23,6 +23,10 @@ These classes were specified to satisfy different use cases, but they likely are
 * http://www.popoloproject.com/specs/vote-event.html
 * http://www.popoloproject.com/specs/count.html
 
+### Core Vocabularies
+These are maintained by the ISA Programme of the European Commission:
+* https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic/core-vocabularies
+
 ## Austria
 * https://github.com/OKFNat/offenewahlen_wikidata especially: https://github.com/OKFNat/offenewahlen_wikidata/issues/14
 * https://github.com/OKFNat/offenewahlen_api/blob/master/DATA.md
