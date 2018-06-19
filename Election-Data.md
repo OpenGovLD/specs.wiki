@@ -4,6 +4,7 @@ This page is about specifications. Input is welcome!
 * International requirements have priority
 * **Both** JSON **and** Linked Data: JSON-LD to unite Open Data and Semantic Web communities
 * Keep specification of data model separate from specification of synchronisation and other features
+* Do not reinvent wheels
 
 The same principles should apply to specifications as those listed on: https://github.com/OpenGovLD/specs/wiki
 
@@ -15,7 +16,12 @@ https://codefor.de/blog/warum-wir-ueber-wahldaten-reden-muessen.html
 https://blog.soton.ac.uk/webteam/2016/02/16/feedback-on-election-vocabulary/
 
 ## Existing vocabularies and specifications
-* https://datastandards.directory/Elections - a list of currently seven specifications, some of them are relevant
+* https://datastandards.directory/Elections - a list of currently seven specifications, some of them are relevant:
+
+* Election Results, Local Government Association (LGA)
+* NIST Election Results Common Data Format
+* Election Data Format, Open Data Institute
+* Results Data Spec Version 2, OpenElections
 
 ### Popolo
 These classes were specified to satisfy different use cases, but they likely are a good start:
