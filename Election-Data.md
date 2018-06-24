@@ -10,14 +10,14 @@ This page is about specifications. Input is welcome!
 The same principles should apply to specifications as those listed on: https://github.com/OpenGovLD/specs/wiki
 
 ## Stakeholders
-# European Parliament
-# National parliaments
-# Municipalities
-# People in charge of elections
-# Historical archives
-# Election software creators
-# Open Data communities
-# Linked Data community
+* European Parliament
+* National parliaments
+* Municipalities
+* People in charge of elections
+* Historical archives
+* Election software creators
+* Open Data communities
+* Linked Data community
 
 ## Articles
 * Warum wir über Wahldaten reden müssen, Ulrike Thalheim und Boris Hekele, 19.01.18
