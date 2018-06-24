@@ -1,10 +1,11 @@
 This page is about specifications. Input is welcome!
 
 ## Principles
-* International requirements have priority
+* Define Scope and Use Cases
+* International requirements should have priority
 * **Both** JSON **and** Linked Data: JSON-LD to unite Open Data and Semantic Web communities
 * Keep specification of data model separate from specification of synchronisation and other features
-* Do not reinvent wheels
+* Do not reinvent wheels - (re)use well-designed specifications and data models
 
 The same principles should apply to specifications as those listed on: https://github.com/OpenGovLD/specs/wiki
 
