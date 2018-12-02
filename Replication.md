@@ -13,6 +13,8 @@
 
 ## Literature (not sorted or ordered)
 
+* [Existing patch approaches](https://github.com/solid/node-solid-server/wiki/Existing-patch-approaches), compiled by Ruben Verborgh
+
 ### RDF Patch
 * [RDF Patch](https://afs.github.io/rdf-delta/rdf-patch.html), relation to following spec version is to be clarified
 * [RDF Patch – Describing Changes to an RDF Dataset](https://afs.github.io/rdf-patch/), Unofficial Draft 26 August 2014
